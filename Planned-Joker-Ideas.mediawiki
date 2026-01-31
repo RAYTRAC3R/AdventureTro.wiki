@@ -1,0 +1,52 @@
+{| class="wikitable sortable"
+!Joker !!Effect !!Cost !!Rarity !!Alignment !!Sprite?
+|-
+||[https://adventuretime.fandom.com/wiki/Scarab Scarab]
+||Something involving either buffs with Lawful jokers, or destroying Chaotic Jokers in return for a buff. Maybe even both?
+||?
+||Rare or Legendary
+||Lawful Evil
+||Needs a character sprite, as he doesn't appear in any game.
+|-
+||[https://adventuretime.fandom.com/wiki/Prismo Prismo]
+||Something similar to [https://balatromods.miraheze.org/wiki/Pokermon/Jirachi Jirachi from Pokermon] perhaps?
+||?
+||Rare or Legendary
+||Neutral Good
+||Needs a character sprite, as I don't *think* he appears in any game with pixel art.
+|-
+||[https://adventuretime.fandom.com/wiki/Vampire_King Vampire King]
+||Spawns a Wheel of Fortune tarot somehow
+||?
+||Rare
+||?? Neutral
+||Needs a character sprite, as I don't *think* he appears in any game.
+|-
+||[https://adventuretime.fandom.com/wiki/The_Fool The Fool]
+||Spawns the Fool tarot somehow
+||?
+||Rare
+||Chaotic Neutral
+||Needs a character sprite, as I don't *think* he appears in any game.
+|-
+||[https://adventuretime.fandom.com/wiki/The_Empress The Empress]
+||Spawns the Empress tarot somehow
+||?
+||Rare
+||?? Evil
+||Needs a character sprite, as I don't *think* she appears in any game.
+|-
+||[https://adventuretime.fandom.com/wiki/The_Hierophant The Hierophant]
+||Spawns the Hierophant tarot somehow
+||?
+||Rare
+||Lawful Evil
+||Needs a character sprite, as I don't *think* he appears in any game.
+|-
+||[https://adventuretime.fandom.com/wiki/The_Moon The Moon]
+||Spawns the Moon tarot somehow
+||?
+||Rare
+||Chaotic Evil
+||Needs a character sprite, as I don't *think* she appears in any game.
+|}
