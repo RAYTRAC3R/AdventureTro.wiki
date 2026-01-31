@@ -1,12 +1,9 @@
+This is a page for brainstorming joker ideas and jotting them down so I don't forget!
+
+===Cosmic Entity Jokers===
+
 {| class="wikitable sortable"
 !Joker !!Effect !!Cost !!Rarity !!Alignment !!Sprite?
-|-
-||[https://adventuretime.fandom.com/wiki/Scarab Scarab]
-||Something involving either buffs with Lawful jokers, or destroying Chaotic Jokers in return for a buff. Maybe even both?
-||?
-||Rare or Legendary
-||Lawful Evil
-||Needs a character sprite, as he doesn't appear in any game.
 |-
 ||[https://adventuretime.fandom.com/wiki/Prismo Prismo]
 ||Something similar to [https://balatromods.miraheze.org/wiki/Pokermon/Jirachi Jirachi from Pokermon] perhaps?
@@ -14,6 +11,20 @@
 ||Rare or Legendary
 ||Neutral Good
 ||Needs a character sprite, as I don't *think* he appears in any game with pixel art.
+|-
+||[https://adventuretime.fandom.com/wiki/Scarab Scarab]
+||Something involving either buffs with Lawful jokers, or destroying Chaotic Jokers in return for a buff. Maybe even both?
+||?
+||Rare or Legendary
+||Lawful Evil
+||Needs a character sprite, as he doesn't appear in any game.
+|}
+
+
+===Vampire Jokers===
+
+{| class="wikitable sortable"
+!Joker !!Effect !!Cost !!Rarity !!Alignment !!Sprite?
 |-
 ||[https://adventuretime.fandom.com/wiki/Vampire_King Vampire King]
 ||Spawns a Wheel of Fortune tarot somehow
@@ -49,4 +60,18 @@
 ||Rare
 ||Chaotic Evil
 ||Needs a character sprite, as I don't *think* she appears in any game.
+|}
+
+
+===Alternate Universe Jokers===
+
+{| class="wikitable sortable"
+!Joker !!Effect !!Cost !!Rarity !!Alignment !!Sprite?
+|-
+||[https://adventuretime.fandom.com/wiki/The_Winter_King_(character) Winter King]
+||Something involving how he projected the crown's madness off of himself and onto his universe's version of PB, perhaps?
+||?
+||Uncommon or Rare
+||Neutral Evil
+||Needs a character sprite, as he doesn't appear in any game.
 |}
