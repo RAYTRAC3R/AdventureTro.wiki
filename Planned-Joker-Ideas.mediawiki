@@ -69,7 +69,7 @@ This is a page for brainstorming joker ideas and jotting them down so I don't fo
 !Joker !!Effect !!Cost !!Rarity !!Alignment !!Sprite?
 |-
 ||[https://adventuretime.fandom.com/wiki/The_Winter_King_(character) Winter King]
-||Something involving how he projected the crown's madness off of himself and onto his universe's version of PB, perhaps?
+||Something involving how he projected the crown's madness off of himself and onto his universe's version of PB, perhaps? Maybe like: Every time a glass card is about to break, give extra mult, but destroy a different card instead of the glass one.
 ||?
 ||Uncommon or Rare
 ||Neutral Evil
