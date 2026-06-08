@@ -1,5 +1,16 @@
 This is a page for brainstorming joker ideas and jotting them down so I don't forget!
 
+{| class="wikitable sortable"
+!Joker !!Effect !!Cost !!Rarity !!Alignment !!Sprite?
+|-
+||[https://adventuretime.fandom.com/wiki/Ice_King Simon Petrikov]
+||Glass cards lose their Glass status instead of breaking.
+||?
+||Common or Uncommon
+||Lawful Good
+||Needs a character sprite, as he doesn't appear in any game.
+|}
+
 ===Cosmic Entity Jokers===
 
 {| class="wikitable sortable"
